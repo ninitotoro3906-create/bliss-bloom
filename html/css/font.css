@@ -1,0 +1,63 @@
+
+@font-face {
+  font-family: 'Inter-Regular';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url(../font/Inter_1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Inter-Light';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url(../font/Inter_1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Comfortaa-Medium';
+  font-style: normal;
+  font-weight: 300 700;
+  src: url(../font/Comfortaa_wght__1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Comfortaa-Regular';
+  font-style: normal;
+  font-weight: 300 700;
+  src: url(../font/Comfortaa_wght__1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Comfortaa-Light';
+  font-style: normal;
+  font-weight: 300 700;
+  src: url(../font/Comfortaa_wght__1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Comfortaa-SemiBold';
+  font-style: normal;
+  font-weight: 300 700;
+  src: url(../font/Comfortaa_wght__1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Lato-Regular';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../font/Lato-Regular_1.ttf) format(truetype);
+}
+
+@font-face {
+  font-family: 'Miama Nueva';
+  src: url('../font/miamanueva.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
